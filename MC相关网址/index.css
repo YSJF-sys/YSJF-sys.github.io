@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.btn {
+    background-color: #1677ff;
+  color: #fff;
+  border: none;
+  padding: 8px 20px;
+  font-size: 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  border-left: 4px solid #005ccc;
+  transition: all 0.2s;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+.btn:hover {
+    background-color: #005ccc;
+    border-left-color: #004aa3;
+}
+.p1 {
+    background-color: #f0f8ff;
+  padding: 15px 20px;
+  border-radius: 8px;
+  border-left: 4px solid #409eff;
+  line-height: 1.6;
+}
+.h3{
+    font-size: 20px;
+  font-weight: bold;
+  color: #333;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  border-left: 4px solid #1677ff;
+  padding-left: 10px;
+}
+ol{
+    background-color: #f8f9fa;
+      border-left: 4px solid #1677ff;
+      padding: 12px 20px;
+      border-radius: 6px;
+      margin: 15px 0;
+}
+ol li a{
+    color: #1677ff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: all 0.2s;
+}
+ol li a:hover {
+  color: #005ccc;
+  border-bottom: 2px solid #1677ff;
+  padding-bottom: 2px;
+}
